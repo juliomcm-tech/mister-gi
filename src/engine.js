@@ -5,7 +5,7 @@
    Dados: arquivo do Gi (seed.json, até à véspera da publicação) + ESPN.
    Só vai à internet quando carregas em ↻. Tudo fica no telemóvel («gi_…»).
    ===================================================================== */
-const APP_VER = '1.1.3';
+const APP_VER = '1.1.4';
 
 /* ---------- utilitários ---------- */
 const $ = s => document.querySelector(s);
